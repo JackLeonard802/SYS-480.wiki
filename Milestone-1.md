@@ -20,3 +20,26 @@
 * Save changes and restart network
 * Unplug IPMI interface
 * Navigate to server IP address and log in
+
+# ISOs and Networking
+
+## ISO acquisition
+
+* Navigate to Storage in ESXi
+* Select New Datastore
+* Create name for datastore and follow defaults in wizard
+* Navigate to Datastore Browser > New Datastore > Create Directory
+* Name it ISOs
+* Go to Host > Actions > Services > Enable Secure Shell
+* From terminal SSH into server as root
+* `cd vmfs/volumes/datastore2-super5/isos`
+* Navigate to ISO folder on web server from browser
+* Copy links and use `wget` to download them to ESXi datastore
+
+## Networking
+
+* Navigate to Networking > Virtual Switches > Add New Standard Virtual Switch
+* Name it and remove uplink
+* Navigate to Port Groups > Add Port Group
+* Name and save it
+
