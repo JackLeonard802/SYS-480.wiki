@@ -79,3 +79,8 @@ poweroff
 
 * Right-click VM > Snapshot
 * Take Snapshot
+
+## Continued VyOS configuration
+
+Change 2nd network to 480-WAN in VM settings
+Power on VM
