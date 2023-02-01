@@ -118,7 +118,7 @@ set system name-server '192.168.4.5'
 * 3 GB RAM
 * 30 GB storage (thin provisioned)
 * 1 network adapter (VM network)
-https://github.com/JackLeonard802/SYS-480/blob/main/docs/images/Screenshot%202023-01-31%20at%2011.13.26%20PM.png
+![](https://github.com/JackLeonard802/SYS-480/blob/main/docs/images/Screenshot%202023-01-31%20at%2011.13.26%20PM.png)
 * Follow default installation steps
 * Create generic username/password
 
