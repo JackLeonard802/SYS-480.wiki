@@ -120,7 +120,24 @@ set system name-server '192.168.4.5'
 
 ## Xubuntu configuration
 
-Log in
-Use wget to pull down the configuration script
-run the script
+* Log in
+* `sudo -i`
+* Use `wget` to pull down the configuration [script](https://raw.githubusercontent.com/JackLeonard802/SYS-480/main/docs/scripts/xubuntu_initconfig.sh)
+* `chmod +x xubuntu_initconfig.sh`
+* Run the script
+* Clean up leftovers from script
+* `shutdown -h now`
+* Disconnect CDROM
+* Switch network adapter to 480-WAN
+* Create secure username/password
+
+### Creating static network configuration
+
+* IP: 10.0.17.100/24
+* Gateway: 10.0.17.2
+* DNS: 10.0.17.2
+* Search Domain: 480.local
+
+
+
 
