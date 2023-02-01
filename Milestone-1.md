@@ -104,3 +104,4 @@ set system host-name '480-fw'
 set system name-server '192.168.4.4'
 set system name-server '192.168.4.5'
 ```
+* Use `ping` to test connection to internet (8.8.8.8 AND google.com)
