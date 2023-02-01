@@ -105,3 +105,22 @@ set system name-server '192.168.4.4'
 set system name-server '192.168.4.5'
 ```
 * Use `ping` to test connection to internet (8.8.8.8 AND google.com)
+
+# Xubuntu
+
+## Create xubuntu VM
+
+* Use steps above
+* 2 CPU
+* 2 GB RAM
+* 16 GB storage (thin provisioned)
+* 1 network adapter (VM netwok)
+* Follow default installation steps
+* Create generic username/password
+
+## Xubuntu configuration
+
+Log in
+Use wget to pull down the configuration script
+run the script
+
