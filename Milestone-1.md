@@ -1,4 +1,6 @@
-# ESXi Installation
+# Day 1 (1/25/2021)
+
+## ESXi Installation
 
 * Navigate to IPMI address
 * Enter credentials (provided by Devin in this case)
@@ -21,9 +23,9 @@
 * Unplug IPMI interface
 * Navigate to server IP address and log in
 
-# ISOs and Networking
+## ISOs and Networking
 
-## ISO acquisition
+### ISO acquisition
 
 * Navigate to Storage in ESXi
 * Select New Datastore
@@ -36,14 +38,14 @@
 * Navigate to ISO folder on web server from browser
 * Copy links and use `wget` to download them to ESXi datastore
 
-## Networking
+### Networking
 
 * Navigate to Networking > Virtual Switches > Add New Standard Virtual Switch
 * Name it and remove uplink
 * Navigate to Port Groups > Add Port Group
 * Name and save it
 
-# 480-fw
+## 480-fw
 
 * Navigate to Virtual Machine > Create / Register Virtual Machine
 * Click Next
@@ -75,17 +77,17 @@ poweroff
 ```
 * Set CDROM to host device
 
-## Taking a snapshot
+### Taking a snapshot
 
 * Right-click VM > Snapshot
 * Take Snapshot
 
-## Continued VyOS configuration
+### Continued VyOS configuration
 
 * Change 2nd network to 480-WAN in VM settings
 * Power on VM
 
-### Configuration Commands
+#### Configuration Commands
 ```
 vyos@480-fw:~$ show configuration commands | grep -v "syslog global\|ntp\|login\|console\|config\|hw-id\|loopback\|conntrack"
 set interfaces ethernet eth0 address '192.168.7.45/24'
@@ -106,9 +108,9 @@ set system name-server '192.168.4.5'
 ```
 * Use `ping` to test connection to internet (8.8.8.8 AND google.com)
 
-# Xubuntu
+## Xubuntu
 
-## Create xubuntu VM
+### Create xubuntu VM
 
 * Use steps above
 * 2 CPU
@@ -118,7 +120,7 @@ set system name-server '192.168.4.5'
 * Follow default installation steps
 * Create generic username/password
 
-## Xubuntu configuration
+### Xubuntu configuration
 
 * Log in
 * `sudo -i`
@@ -131,7 +133,9 @@ set system name-server '192.168.4.5'
 * Switch network adapter to 480-WAN
 * Create secure username/password
 
-### Creating static network configuration
+# Day 2 (1/31/2023)
+
+#### Creating static network configuration
 
 * IP: 10.0.17.100/24
 * Gateway: 10.0.17.2
