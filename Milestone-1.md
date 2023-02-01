@@ -115,8 +115,8 @@ set system name-server '192.168.4.5'
 
 * Use steps above
 * 2 CPU
-* 2 GB RAM
-* 16 GB storage (thin provisioned)
+* 3 GB RAM
+* 30 GB storage (thin provisioned)
 * 1 network adapter (VM network)
 ![](https://github.com/JackLeonard802/SYS-480/blob/main/docs/images/Screenshot%202023-01-31%20at%2010.54.16%20PM.png)
 * Follow default installation steps
