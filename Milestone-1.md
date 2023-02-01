@@ -58,6 +58,7 @@
 * 8 GB Storage, Thin provisioned
 * Set both network adapters to VM Network
 * Select VyOS ISO under CD (connect at power on)
+![](https://github.com/JackLeonard802/SYS-480/blob/main/docs/images/Screenshot%202023-01-31%20at%2010.54.41%20PM.png)
 * Power on
 * Log in (vyos/vyos)
 * `install image`
@@ -116,7 +117,8 @@ set system name-server '192.168.4.5'
 * 2 CPU
 * 2 GB RAM
 * 16 GB storage (thin provisioned)
-* 1 network adapter (VM netwok)
+* 1 network adapter (VM network)
+![](https://github.com/JackLeonard802/SYS-480/blob/main/docs/images/Screenshot%202023-01-31%20at%2010.54.16%20PM.png)
 * Follow default installation steps
 * Create generic username/password
 
@@ -141,6 +143,7 @@ set system name-server '192.168.4.5'
 * Gateway: 10.0.17.2
 * DNS: 10.0.17.2
 * Search Domain: 480.local
+![](https://github.com/JackLeonard802/SYS-480/blob/main/docs/images/Screenshot%202023-01-31%20at%2010.57.47%20PM.png)
 
 
 
