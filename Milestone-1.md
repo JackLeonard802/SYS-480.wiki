@@ -43,3 +43,39 @@
 * Navigate to Port Groups > Add Port Group
 * Name and save it
 
+# 480-fw
+
+* Navigate to Virtual Machine > Create / Register Virtual Machine
+* Click Next
+* Name it
+* Select ESXi Version (7.0 in this case)
+* Select OS (Debian 10 x64)
+* Store on separate datastore from host OS
+* Add network adapter
+* 1 GB Ram
+* 8 GB Storage, Thin provisioned
+* Set both network adapters to VM Network
+* Select VyOS ISO under CD (connect at power on)
+* Power on
+* Log in (vyos/vyos)
+* `install image`
+* Select defaaults
+* Set generic password
+* `reboot`
+```
+configure
+delete interfaces ethernet eth0 hw-id
+delete interfaces ethernet eth1 hw-id
+set interfaces ethernet eth0 address dhcp
+set service ssh listen-address 0.0.0.0
+commit
+save
+exit
+poweroff
+```
+* Set CDROM to host device
+
+## Taking a snapshot
+
+* Right-click VM > Snapshot
+* Take Snapshot
