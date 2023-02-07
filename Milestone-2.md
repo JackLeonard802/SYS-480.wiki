@@ -30,7 +30,9 @@
 
 * `Install-ADDSForest -DomainName jack.local -InstallDns`
 
-Wait for the system to reboot
+* Reboot the system
+
+# Day 2 2/7/2023
 
 Reverse lookup zones & A/PTR Records
 
