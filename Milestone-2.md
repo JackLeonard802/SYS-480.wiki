@@ -28,16 +28,9 @@
 
 ### ADDS/DNS
 
-* ``
-```
-# Install Active Directory Domain Services
-Add-WindowsFeature AD-Domain-Services
+* `Add-WindowsFeature AD-Domain-Services`
 
-# Create a new forest and domain name.local
-# After this command run you will need to set the DSRM password - REMEMBER THIS PASSWORD!!!!!
-# Press [A] when prompted to continue operation
-Install-ADDSForest -DomainName quentin.local -InstallDNS # Change this to yourname.local
-```
+
 Wait for the system to reboot
 
 Reverse lookup zones & A/PTR Records
