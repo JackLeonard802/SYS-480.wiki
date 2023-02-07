@@ -3,18 +3,14 @@
 ### sysprepped Windows 2019 Server baseline
 
 * Download and run this [script](https://raw.githubusercontent.com/JackLeonard802/SYS-480/main/docs/scripts/windows-prep.ps1) to prep the system for configuration
-
 * Take a snapshot of dc1
   * Right click on DC1 > Snapshots > Take Snapshot
-
 * Turn DC1 back on and set the Administrator password
 
 ### Networking
 
 * DC1 need to be changed to the 480-WAN segment
-
   * Right click DC1 on the Navigator bar > Edit Settings
-
   * Change the Network Adapter to 480-WAN
 
 ### sconfig
@@ -30,6 +26,9 @@
 
 * `Add-WindowsFeature AD-Domain-Services`
 
+![](https://github.com/JackLeonard802/SYS-480/blob/main/docs/images/Screenshot%202023-02-07%20at%204.32.49%20PM.png)
+
+* `Install-ADDSForest -DomainName jack.local -InstallDns`
 
 Wait for the system to reboot
 
