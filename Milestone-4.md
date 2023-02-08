@@ -7,6 +7,20 @@
 ![image](https://user-images.githubusercontent.com/71239122/217564481-a873d35e-1c8d-4eb0-a0a9-274c9c682a25.png)
 ![image](https://user-images.githubusercontent.com/71239122/217565763-493abce4-738e-4b13-9d2b-9dde7f3f2434.png)
 ![image](https://user-images.githubusercontent.com/71239122/217565903-5ffb8a55-1540-4f8b-b077-f16c1fd4b240.png)
+![image](https://user-images.githubusercontent.com/71239122/217585441-1ec40a9d-2883-46b9-a17e-a2731a8bd7d5.png)
+![image](https://user-images.githubusercontent.com/71239122/217588751-c534a658-8b29-4dd4-88df-dd76be27539f.png)
+![image](https://user-images.githubusercontent.com/71239122/217591089-a59b50c9-d6b4-4d20-a369-0946b0bfc907.png)
+![image](https://user-images.githubusercontent.com/71239122/217595159-fc07551b-1046-4e11-b5bc-75dab9fbdef0.png)
+![image](https://user-images.githubusercontent.com/71239122/217595352-b5efa151-d539-4630-a173-7e4890257d02.png)
+![image](https://user-images.githubusercontent.com/71239122/217595471-096b09d1-f4ff-4a4c-8e65-6653f6a10b56.png)
+![image](https://user-images.githubusercontent.com/71239122/217595571-44987ed5-3b6c-47fb-9a46-fdaae9bd4e8e.png)
+![image](https://user-images.githubusercontent.com/71239122/217595768-b9db7fc3-7f3c-49e0-8351-61a0e9f8e12b.png)
+![image](https://user-images.githubusercontent.com/71239122/217595875-fe02aa97-ffd5-4b78-a9c8-21453106e097.png)
+![image](https://user-images.githubusercontent.com/71239122/217595955-a33a0a06-1c34-4e76-a711-e92e55eb1227.png)
+![image](https://user-images.githubusercontent.com/71239122/217596003-b6e1b328-a274-4ad4-8297-54bfe41dde92.png)
+![image](https://user-images.githubusercontent.com/71239122/217600425-93f47edd-da15-41c5-a870-a7163a4491bc.png)
+
+
 ^ Restart domain controller after running
 ![image](https://user-images.githubusercontent.com/71239122/217568456-9eceaa9a-ecc3-44b1-9328-0084794b5d48.png)
 Ensure to install ADCS Tools
