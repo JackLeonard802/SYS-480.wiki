@@ -8,6 +8,11 @@
 ![image](https://user-images.githubusercontent.com/71239122/217565763-493abce4-738e-4b13-9d2b-9dde7f3f2434.png)
 ![image](https://user-images.githubusercontent.com/71239122/217565903-5ffb8a55-1540-4f8b-b077-f16c1fd4b240.png)
 ^ Restart domain controller after running
+![image](https://user-images.githubusercontent.com/71239122/217568456-9eceaa9a-ecc3-44b1-9328-0084794b5d48.png)
+Ensure to install ADCS Tools
+![image](https://user-images.githubusercontent.com/71239122/217576563-c20b9eff-c309-4d9b-a796-66c4cec5173f.png)
+![image](https://user-images.githubusercontent.com/71239122/217576840-06bbbc5f-17a8-4cda-9941-864a7db157c4.png)
+![image](https://user-images.githubusercontent.com/71239122/217577808-0c835db4-40a9-41ff-bdd2-7c0e9bd746b3.png)
 
 
 ## Milestone 4.2 Powershell, PowerCLI and First Clone
