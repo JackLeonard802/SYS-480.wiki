@@ -43,18 +43,18 @@
 
 * Create A and PTR records for vcenter, respectively
   * `Add-DnsServerResourceRecordA -Name "vcenter.jack.local" -ZoneName "jack.local" -AllowUpdateAny -IPv4Address "10.0.17.3"`
-  * `Add-DnsServerResourceRecordPtr -Name "vcenter" -ZoneName "17.0.10.in-addr.arpa" -AllowUpdateAny -AgeRecord -PtrDomainName "jack.local"`
+  * `Add-DnsServerResourceRecordPtr -Name "3" -ZoneName "17.0.10.in-addr.arpa" -AllowUpdateAny -AgeRecord -PtrDomainName "vcenter.jack.local"`
 
 * Create A and PTR records for 480-fw, respectively
   * `Add-DnsServerResourceRecordA -Name "480-fw" -ZoneName "jack.local" -AllowUpdateAny -IPv4Address "10.0.17.2"`
-  * `Add-DnsServerResourceRecordPtr -Name "480-fw" -ZoneName "17.0.10.in-addr.arpa" -AllowUpdateAny -AgeRecord -PtrDomainName "jack.local"`
+  * `Add-DnsServerResourceRecordPtr -Name "2" -ZoneName "17.0.10.in-addr.arpa" -AllowUpdateAny -AgeRecord -PtrDomainName "480-fw.jack.local"`
 
 * Create the A and PTR records for xubuntu-wan, respectively
   * `Add-DnsServerResourceRecordA -Name "xubuntu-wan" -ZoneName "jack.local" -AllowUpdateAny -IPv4Address "10.0.17.100"`
-  * `Add-DnsServerResourceRecordPtr -Name "xubuntu-wan" -ZoneName "17.0.10.in-addr.arpa" -AllowUpdateAny -AgeRecord -PtrDomainName "jack.local"`
+  * `Add-DnsServerResourceRecordPtr -Name "100" -ZoneName "17.0.10.in-addr.arpa" -AllowUpdateAny -AgeRecord -PtrDomainName "xubuntu-wan.jack.local"`
 
 * Create a PTR record for dc1
-  * `Add-DnsServerResourceRecordPtr -Name "dc1" -ZoneName "17.0.10.in-addr.arpa" -AllowUpdateAny -AgeRecord -PtrDomainName "jack.local"`
+  * `Add-DnsServerResourceRecordPtr -Name "4" -ZoneName "17.0.10.in-addr.arpa" -AllowUpdateAny -AgeRecord -PtrDomainName "dc1.jack.local"`
 
 ### Enable RDP
 * `Set-ItemProperty -Path 'HKLM:\System\CurrentControlSet\Control\Terminal Server' -name "fDenyTSConnections" -value 0`
