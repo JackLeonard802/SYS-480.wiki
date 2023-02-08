@@ -56,6 +56,7 @@
 * Navigate to IP or FQDN and log in as administrator
 <img width="1369" alt="Screenshot 2023-02-07 at 11 04 50 PM" src="https://user-images.githubusercontent.com/71239122/217432866-80b2324c-9aca-47a5-bf31-53581902b6c1.png">
 
+## Creating a datacenter
 * Right-click on "vcenter.jack.local"
 * Select "New Datacenter..."
 <img width="381" alt="Screenshot 2023-02-07 at 11 06 25 PM" src="https://user-images.githubusercontent.com/71239122/217432874-747dd1a8-a24e-414c-966a-7d823e492d45.png">
@@ -63,6 +64,7 @@
 * Name the datacenter
 <img width="573" alt="Screenshot 2023-02-07 at 11 06 36 PM" src="https://user-images.githubusercontent.com/71239122/217432880-434834ce-629d-4cc2-9575-ad1efedd308f.png">
 
+## Adding the ESXi host
 * Right-click on the new datacenter
 * Select "Add Host..."
 <img width="443" alt="Screenshot 2023-02-07 at 11 07 08 PM" src="https://user-images.githubusercontent.com/71239122/217432885-68509f08-59a3-4174-9bea-cc5c9d0e5c44.png">
