@@ -22,6 +22,15 @@ Ensure to install ADCS Tools
 ![image](https://user-images.githubusercontent.com/71239122/217576563-c20b9eff-c309-4d9b-a796-66c4cec5173f.png)
 ![image](https://user-images.githubusercontent.com/71239122/217576840-06bbbc5f-17a8-4cda-9941-864a7db157c4.png)
 ![image](https://user-images.githubusercontent.com/71239122/217577808-0c835db4-40a9-41ff-bdd2-7c0e9bd746b3.png)
+![image](https://user-images.githubusercontent.com/71239122/219068526-ae579607-df70-45a8-9c41-9ac218634f7e.png)
+![image](https://user-images.githubusercontent.com/71239122/219089640-cb27da35-ef3d-4570-a40b-534088319736.png)
+
+# Day 2
+
+![image](https://user-images.githubusercontent.com/71239122/219069106-e13a5fbe-a9c8-42b6-a9ad-c5a48e715d5f.png)
+![image](https://user-images.githubusercontent.com/71239122/219087789-93c0513f-1dc5-4b7a-97d6-236ff3a3610d.png)
+![image](https://user-images.githubusercontent.com/71239122/219089191-02b6d346-8579-4f5a-a049-6500dff3cb78.png)
+![image](https://user-images.githubusercontent.com/71239122/219089966-23f0954b-88e8-49dc-bd94-20c9daa0a3c4.png)
 
 
 ## Milestone 4.2 Powershell, PowerCLI and First Clone
