@@ -104,13 +104,16 @@ Write-Host $PSVersionTable
 
 * `$vcenter = "vcenter.jack.local"`
 * `Connect-VIserver -server $vcenter` to connect to vcenter
+* ![image](https://user-images.githubusercontent.com/71239122/220659234-f513ee19-01b5-4e05-9116-0618b3e53507.png)
 
 ### Creating a linked clone
-* ![image](https://user-images.githubusercontent.com/71239122/220659234-f513ee19-01b5-4e05-9116-0618b3e53507.png)
+
 * `$vm = Get-VM -Name dc-1`
 * ![image](https://user-images.githubusercontent.com/71239122/220661288-177b927e-138d-4ad0-98fc-b2de2ca2e62f.png)
+
 * `$snapshot=Get-Snapshot -Vm $vm -Name "Base"`
 * ![image](https://user-images.githubusercontent.com/71239122/220663761-0a4b3700-a180-4a22-be19-402046995a23.png)
+
 * `$vmhost=Get-VMHost -Name "192.168.7.15"`
 * ![image](https://user-images.githubusercontent.com/71239122/220665504-2686bf9c-482f-4c27-81b2-10f67f1422cc.png)
 
@@ -133,5 +136,8 @@ Write-Host $PSVersionTable
 * ![image](https://user-images.githubusercontent.com/71239122/220670825-401eed13-73b2-4be7-9a79-9c90f20df8e2.png)
 
 * Cloner [Script](https://github.com/JackLeonard802/SYS-480/blob/main/docs/scripts/Cloner.ps1) can be used for automating the previous tasks
+
 ## Milestone 4.3 Ubuntu Server Base VM and Linked Clone
+
+
 
