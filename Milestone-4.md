@@ -88,15 +88,24 @@ Write-Host $PSVersionTable
 ```
 * ![image](https://user-images.githubusercontent.com/71239122/220647228-087f649f-68bf-4bd8-9874-493bd66f2f04.png)
 * ![image](https://user-images.githubusercontent.com/71239122/220647525-401e7db9-847b-46ce-9043-8a3d84d593f5.png)
+
+### Connecting to vSphere with PowerCLI
+* Install the VMwaare.PowerCLI module
 * `Install-Module VMware.PowerCLI -Scope CurrentUser`
 * ![image](https://user-images.githubusercontent.com/71239122/220647962-42289b1e-3f5f-42fb-b615-44fe2a4bc155.png)
-* `Get-Module VMware.PowerCLI -ListAvailable`
-* ![image](https://user-images.githubusercontent.com/71239122/220648477-6382da21-8ca5-43d2-b571-f5fa2edc0dcd.png)
+
+* Set the Invalid Certificate Action to Ignore
 * `Set-PowerCLIConfiguration -InvalidCertificateAction Ignore`
 * ![image](https://user-images.githubusercontent.com/71239122/220657890-57508f1c-1b79-486e-8eb9-06eba87b6823.png)
-* `Set-PowerCLIConfiguration -Scope User -ParticipateInCEIP $false`
+
+
+* `Set-PowerCLIConfiguration -Scope User -ParticipateInCEIP $false` to suppress Customer Experience Improvement Program 
 * ![image](https://user-images.githubusercontent.com/71239122/220658289-9270018e-5ee6-49e1-822b-d34f9f7d0900.png)
-* 
+
+* `$vcenter = "vcenter.jack.local"`
+* `Connect-VIserver -server $vcenter` to connect to vcenter
+
+### Creating a linked clone
 * ![image](https://user-images.githubusercontent.com/71239122/220659234-f513ee19-01b5-4e05-9116-0618b3e53507.png)
 * `$vm = Get-VM -Name dc-1`
 * ![image](https://user-images.githubusercontent.com/71239122/220661288-177b927e-138d-4ad0-98fc-b2de2ca2e62f.png)
