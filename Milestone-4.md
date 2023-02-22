@@ -37,10 +37,10 @@
 
 # Day 2 2/15/2023
 
-![image](https://user-images.githubusercontent.com/71239122/219069106-e13a5fbe-a9c8-42b6-a9ad-c5a48e715d5f.png)
-![image](https://user-images.githubusercontent.com/71239122/219087789-93c0513f-1dc5-4b7a-97d6-236ff3a3610d.png)
-![image](https://user-images.githubusercontent.com/71239122/219089191-02b6d346-8579-4f5a-a049-6500dff3cb78.png)
-![image](https://user-images.githubusercontent.com/71239122/219089966-23f0954b-88e8-49dc-bd94-20c9daa0a3c4.png)
+* ![image](https://user-images.githubusercontent.com/71239122/219069106-e13a5fbe-a9c8-42b6-a9ad-c5a48e715d5f.png)
+* ![image](https://user-images.githubusercontent.com/71239122/219087789-93c0513f-1dc5-4b7a-97d6-236ff3a3610d.png)
+* ![image](https://user-images.githubusercontent.com/71239122/219089191-02b6d346-8579-4f5a-a049-6500dff3cb78.png)
+* ![image](https://user-images.githubusercontent.com/71239122/219089966-23f0954b-88e8-49dc-bd94-20c9daa0a3c4.png)
 
 # Day 3 2/22/2023
 ## Milestone 4.2 Powershell, PowerCLI and First Clone
@@ -56,50 +56,51 @@ cat >> ~/.ansible.cfg << EOF
 host_key_checking = false
 EOF
 ```
-![image](https://user-images.githubusercontent.com/71239122/220645768-59d8c95e-2e8c-4481-a44e-064882314f8f.png)
-![image](https://user-images.githubusercontent.com/71239122/220646409-460b47ec-c27c-4b8d-b640-0aa45b29f717.png)
+* ![image](https://user-images.githubusercontent.com/71239122/220645768-59d8c95e-2e8c-4481-a44e-064882314f8f.png)
+* ![image](https://user-images.githubusercontent.com/71239122/220646409-460b47ec-c27c-4b8d-b640-0aa45b29f717.png)
 * Log out and log back in
 ```
 sudo snap install powershell --classic
 pwsh
 Write-Host $PSVersionTable
 ```
-![image](https://user-images.githubusercontent.com/71239122/220647228-087f649f-68bf-4bd8-9874-493bd66f2f04.png)
-![image](https://user-images.githubusercontent.com/71239122/220647525-401e7db9-847b-46ce-9043-8a3d84d593f5.png)
+* ![image](https://user-images.githubusercontent.com/71239122/220647228-087f649f-68bf-4bd8-9874-493bd66f2f04.png)
+* ![image](https://user-images.githubusercontent.com/71239122/220647525-401e7db9-847b-46ce-9043-8a3d84d593f5.png)
 * `Install-Module VMware.PowerCLI -Scope CurrentUser`
-![image](https://user-images.githubusercontent.com/71239122/220647962-42289b1e-3f5f-42fb-b615-44fe2a4bc155.png)
+* ![image](https://user-images.githubusercontent.com/71239122/220647962-42289b1e-3f5f-42fb-b615-44fe2a4bc155.png)
 * `Get-Module VMware.PowerCLI -ListAvailable`
-![image](https://user-images.githubusercontent.com/71239122/220648477-6382da21-8ca5-43d2-b571-f5fa2edc0dcd.png)
+* ![image](https://user-images.githubusercontent.com/71239122/220648477-6382da21-8ca5-43d2-b571-f5fa2edc0dcd.png)
 * `Set-PowerCLIConfiguration -InvalidCertificateAction Ignore`
-![image](https://user-images.githubusercontent.com/71239122/220657890-57508f1c-1b79-486e-8eb9-06eba87b6823.png)
+* ![image](https://user-images.githubusercontent.com/71239122/220657890-57508f1c-1b79-486e-8eb9-06eba87b6823.png)
 * `Set-PowerCLIConfiguration -Scope User -ParticipateInCEIP $false`
-![image](https://user-images.githubusercontent.com/71239122/220658289-9270018e-5ee6-49e1-822b-d34f9f7d0900.png)
+* ![image](https://user-images.githubusercontent.com/71239122/220658289-9270018e-5ee6-49e1-822b-d34f9f7d0900.png)
 * 
-![image](https://user-images.githubusercontent.com/71239122/220659234-f513ee19-01b5-4e05-9116-0618b3e53507.png)
+* ![image](https://user-images.githubusercontent.com/71239122/220659234-f513ee19-01b5-4e05-9116-0618b3e53507.png)
 * `$vm = Get-VM -Name dc-1`
-![image](https://user-images.githubusercontent.com/71239122/220661288-177b927e-138d-4ad0-98fc-b2de2ca2e62f.png)
+* ![image](https://user-images.githubusercontent.com/71239122/220661288-177b927e-138d-4ad0-98fc-b2de2ca2e62f.png)
 * `$snapshot=Get-Snapshot -Vm $vm -Name "Base"`
-![image](https://user-images.githubusercontent.com/71239122/220663761-0a4b3700-a180-4a22-be19-402046995a23.png)
+* ![image](https://user-images.githubusercontent.com/71239122/220663761-0a4b3700-a180-4a22-be19-402046995a23.png)
 * `$vmhost=Get-VMHost -Name "192.168.7.15"`
-![image](https://user-images.githubusercontent.com/71239122/220665504-2686bf9c-482f-4c27-81b2-10f67f1422cc.png)
+* ![image](https://user-images.githubusercontent.com/71239122/220665504-2686bf9c-482f-4c27-81b2-10f67f1422cc.png)
 
 * `$ds=Get-Datastore -Name "datastore1-super5"`
-![image](https://user-images.githubusercontent.com/71239122/220666025-71ac185d-5857-4c81-bf9d-2a0291118f06.png)
+* ![image](https://user-images.githubusercontent.com/71239122/220666025-71ac185d-5857-4c81-bf9d-2a0291118f06.png)
 
 * `$linkedClone= "{0}.linked" -f $vm.name`
-![image](https://user-images.githubusercontent.com/71239122/220666204-08c9cf22-aa7e-4198-a575-6870ef5f3182.png)
+* ![image](https://user-images.githubusercontent.com/71239122/220666204-08c9cf22-aa7e-4198-a575-6870ef5f3182.png)
 
 * `$linkedVM = New-VM -LinkedClone -Name $linkedClone -VM $vm -ReferenceSnapshot $snapshot -VMHost $vmhost -Datastore $ds`
-![image](https://user-images.githubusercontent.com/71239122/220666444-0a2a01b8-862c-47d5-93dd-5b6b68cfdf08.png)
+* ![image](https://user-images.githubusercontent.com/71239122/220666444-0a2a01b8-862c-47d5-93dd-5b6b68cfdf08.png)
 
 * `$newVM = New-VM -Name "server2019.gui.base" -VM $linkedVM -VMHost $vmhost -Datastore $ds`
-![image](https://user-images.githubusercontent.com/71239122/220669162-fd6f8f72-9cf7-4f06-bc61-f56a6f75d41f.png)
+* ![image](https://user-images.githubusercontent.com/71239122/220669162-fd6f8f72-9cf7-4f06-bc61-f56a6f75d41f.png)
 
 * `$newVM | New-Snapshot -Name "Base"`
-![image](https://user-images.githubusercontent.com/71239122/220669696-38075c9e-61ff-4866-8637-4b32123513f1.png)
+* ![image](https://user-images.githubusercontent.com/71239122/220669696-38075c9e-61ff-4866-8637-4b32123513f1.png)
 
 * `$linkedVM | Remove-VM`
-![image](https://user-images.githubusercontent.com/71239122/220670825-401eed13-73b2-4be7-9a79-9c90f20df8e2.png)
+* ![image](https://user-images.githubusercontent.com/71239122/220670825-401eed13-73b2-4be7-9a79-9c90f20df8e2.png)
 
+* Cloner [Script](https://github.com/JackLeonard802/SYS-480/blob/main/docs/scripts/Cloner.ps1) can be used for automating the previous tasks
 ## Milestone 4.3 Ubuntu Server Base VM and Linked Clone
 
