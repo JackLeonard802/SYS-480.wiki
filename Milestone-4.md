@@ -213,6 +213,21 @@ $linkedVM | Remove-VM -DeletePermanently
 # Displays VMs
 Get-VM
 ```
+* Enter the following information:
+  * Enter VM Name: `Ubuntu.22.04.1.base`
+  * Enter snapshot name: `Base`
+  * Enter IP of VmHost: `192.168.7.15`
+  * Enter datastore name: `datastore1-super5`
+  * Enter network adapter: `480-WAN` (press Y when prompted)
+  * Enter clone name: `awx`
+  * Press Y when prompted
+
+<img width="915" alt="image" src="https://user-images.githubusercontent.com/71239122/220802026-721e23f8-ba56-44bb-a87b-c44121ecf676.png">
+
+* Run `Get-VM` to verify VM has been created
+<img width="419" alt="image" src="https://user-images.githubusercontent.com/71239122/220802105-848e384b-4fae-4da1-abf7-9ce43032534f.png">
+
+* Verify DHCP to ensure connectivity
 
 
 
