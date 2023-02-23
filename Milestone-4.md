@@ -139,5 +139,82 @@ Write-Host $PSVersionTable
 
 ## Milestone 4.3 Ubuntu Server Base VM and Linked Clone
 
+### Creating Ubuntu Server Base
+* Create new VM and Template folders under the 480-DevOps folder titled BASEVM and PROD, and relocate the base/production VMs accordingly
+<img width="281" alt="image" src="https://user-images.githubusercontent.com/71239122/220764508-1d032005-11e2-424a-8e17-953f5b7cf70e.png">
+
+* Create an Ubuntu Server VM from an ISO file
+<img width="771" alt="image" src="https://user-images.githubusercontent.com/71239122/220774667-1df0c99f-4ec3-4d6a-a6ed-ba570debb1a4.png">
+
+* Install Ubuntu Server with mostly default settings
+<img width="836" alt="image" src="https://user-images.githubusercontent.com/71239122/220778022-b8a367db-63d4-4745-94ea-9b18e1a16759.png">
+
+* Update to the new installer
+* Create named sudo user
+* Install OpenSSH Server
+* No Server Snaps
+* Disable ipv6 with the following commands:
+```
+sudo sysctl -w net.ipv6.conf.all.disable_ipv6=1
+sudo sysctl -w net.ipv6.conf.default.disable_ipv6=1
+sudo sysctl -w net.ipv6.conf.lo.disable_ipv6=1
+```
+* Download and run this [script](https://github.com/JackLeonard802/SYS-480/blob/main/docs/scripts/ubuntuserv_initconfig.sh)
+* Shut down, remove the CD drive, and take Base snapshot
+
+### Creating AWX with PowerCLI script
+
+* Use the following script to create the AWX VM:
+```
+# Prompt user for VM name
+$vmName = Read-Host -Prompt "Enter VM Name: "
+# Define VM variable from VM name
+$vm = Get-VM -Name $vmName
+
+# Prompt User for name of snapshot
+$snapName = Read-Host -Prompt "Enter snapshot name: " 
+# Take snapshot of VM
+$snapshot = Get-Snapshot -Vm $vm -Name $snapName 
+
+# Prompt user for IP of vmHost
+$hostIP = Read-Host -Prompt "Enter IP of VmHost: "
+# Define vmHost
+$vmHost = Get-VMHost -Name $hostIP
+
+# Prompt user for name of datastore
+$dsName = Read-Host -Prompt "Enter datastore name: "
+# Define Datastore
+$ds = Get-Datastore -Name $dsName 
+
+# Defines linked clone
+$linkedClone = "{0}.linked" -f $vm.name
+
+# Defines Linked VM
+$linkedVM = New-VM -LinkedClone -Name $linkedClone -VM $vm -ReferenceSnapshot $snapshot -VMHost $vmhost -Datastore $ds
+
+# Promts user for network adapter name:
+$adaptName = Read-Host -Prompt "Enter network adapter: "
+# Assigns net adapter to linked VM
+$linkedVM | Get-NetworkAdapter | Set-NetworkAdpater -NetworkName $adaptName
+
+# Prompts user for clone name
+$cloneName = Read-Host -Prompt "Enter clone name: "
+# Defines new VM
+$newVM = New-VM -Name $cloneName -VM $linkedVM -VMHost $vmhost -Datastore $ds
+
+# Prompts user for name of new Vm snapshot
+$newVMSnap = Read-Host -Prompt "Enter the name for the snapshot of the new VM"
+# Takes snapshot of new Vm
+$newVM | New-Snapshot -Name $newVMSnap
+
+# Removes linked clone
+$linkedVM | Remove-VM -DeletePermanently
+
+# Displays VMs
+Get-VM
+```
+
+
+
 
 
