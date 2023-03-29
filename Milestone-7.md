@@ -35,5 +35,5 @@ set system name-server '10.0.17.4'
 ```
 ### Ansible
 
-[fw-blue1-vars.yaml](https://github.com/JackLeonard802/SYS-480/blob/main/ansible/fw-blue1-vars.yaml)
-[vyos-blue.yml](https://github.com/JackLeonard802/SYS-480/blob/main/ansible/vyos-blue.yml)
+* [fw-blue1-vars.yaml](https://github.com/JackLeonard802/SYS-480/blob/main/ansible/fw-blue1-vars.yaml)
+* [vyos-blue.yml](https://github.com/JackLeonard802/SYS-480/blob/main/ansible/vyos-blue.yml)
