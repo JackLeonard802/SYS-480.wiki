@@ -35,5 +35,6 @@ set system name-server '10.0.17.4'
 ```
 ### Ansible
 
-* [fw-blue1-vars.yaml](https://github.com/JackLeonard802/SYS-480/blob/main/ansible/fw-blue1-vars.yaml)
-* [vyos-blue.yml](https://github.com/JackLeonard802/SYS-480/blob/main/ansible/vyos-blue.yml)
+* [fw-blue1-vars.yaml](https://github.com/JackLeonard802/SYS-480/blob/main/ansible/fw-blue1-vars.yaml) stores the variables that are called in the playbook
+* [vyos-blue.yml](https://github.com/JackLeonard802/SYS-480/blob/main/ansible/vyos-blue.yml) maps out the actions to be carried out on the target device
+> Note: Ansible syntax is very important. Use 2 spaces instead of tabs, and check your spelling!!!
