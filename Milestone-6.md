@@ -177,7 +177,7 @@ ansible_python_interpreter=/usr/bin/python3
 ## Ansible Ping
 * Run this command with an inventory file to test the connection to a system
 ```
-ansible vyos -m ping -i fw-blu1-vars.txt --user vyos --ask-pass
+ansible vyos -m ping -i blue1-fw-vars.txt --user vyos --ask-pass
 ```
 
 ## VyOS Config
@@ -308,5 +308,5 @@ system {
 ## Running the playbook
 * Use the following command to run the ansible playbook on the target system
 ```
-ansible-playbook -i fw-blue1-vars.txt --user vyos --ask-pass vyos-config.yml
+ansible-playbook -i blue1-fw-vars.txt --user vyos --ask-pass vyos-config.yml
 ```
