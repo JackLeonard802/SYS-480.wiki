@@ -38,3 +38,10 @@ set system name-server '10.0.17.4'
 * [fw-blue1-vars.yaml](https://github.com/JackLeonard802/SYS-480/blob/main/ansible/fw-blue1-vars.yaml) stores the variables that are called in the playbook
 * [vyos-blue.yml](https://github.com/JackLeonard802/SYS-480/blob/main/ansible/vyos-blue.yml) maps out the actions to be carried out on the target device
 > Note: Ansible syntax is very important. Use 2 spaces instead of tabs, and check your spelling!!!
+
+# 7.3 + 7.4
+## Ansible
+* [linux.yaml](https://github.com/JackLeonard802/SYS-480/blob/main/ansible/linux%20copy.yaml) stores the variables that are called in the Rocky and Ubuntu Playbooks
+* [netplan.j2](https://github.com/JackLeonard802/SYS-480/blob/main/ansible/templates/netplan.j2) serves as a template file for the Ubuntu netplan configuration, and is called upon in the Ubuntu playbook
+* [rocky-playbook.yml](https://github.com/JackLeonard802/SYS-480/blob/main/ansible/rocky-playbook.yml) maps out the actions to be carried out on the target Rocky systems
+* [ubuntu-playbook.yml](https://github.com/JackLeonard802/SYS-480/blob/main/ansible/ubuntu-playbook.yml) maps out the actions to be carried out on the target Ubuntu systems
